@@ -1,0 +1,6 @@
+{
+  "name": "CareerOS",
+  "description": "AI-powered student career guidance workspace helping college students move from career confusion to clarity across discovery, roadmaps, upskilling, portfolio, opportunities, resume building, internships, and an interactive Gemini career mentor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
